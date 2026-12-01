@@ -15,3 +15,19 @@ buildNumber.properties
 .project
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
+
+# Local configuration
+config.properties
+*.env
+
+# IDE & Editor (IntelliJ IDEA, VS Code, NetBeans)
+.idea/
+*.iml
+.vscode/
+nbproject/
+.settings/
+
+# Operation & log system file
+.DS_Store
+Thumbs.db
+*.log

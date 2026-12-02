@@ -1,0 +1,200 @@
+<mxfile host="Electron">
+  <diagram name="Halaman-1" id="vaXLg_Sd2sNHWtdp7Xgy">
+    <mxGraphModel dx="980" dy="714" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_5RjnMa_KyDkWEGRhcPE-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Kategori" vertex="1">
+          <mxGeometry height="40" width="130" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-8" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" x="-0.0714" as="geometry">
+            <Array as="points">
+              <mxPoint x="294" y="115" />
+            </Array>
+            <mxPoint x="170" y="115" as="sourcePoint" />
+            <mxPoint x="310" y="115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_5RjnMa_KyDkWEGRhcPE-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="-intKategori : int&lt;div&gt;-namaKategori : String&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="130" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Menu" vertex="1">
+          <mxGeometry height="40" width="120" x="294" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-7" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;- idMenu : int&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- namaMenu : String&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- harga : double&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- stok : int&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- aktif : boolean&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="120" x="294" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-4" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-11" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-10" value="">
+          <mxGeometry relative="1" x="0.25" as="geometry">
+            <Array as="points">
+              <mxPoint x="585" y="230" />
+              <mxPoint x="585" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-6" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;- idDetail : int&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- jumlah : int&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- hargaSatuan : double&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- subtotal : double&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="130" x="520" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;DetailPesanan&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="520" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-13" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-10" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;Pesanan&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="145" x="505" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-56" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-71" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-12" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;- idPesanan : int&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- tanggal : LocalDateTime&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- totalBayar : double&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- status : StatusPesanan&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="145" x="505" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-17" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-20" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-19" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="361.25" />
+              <mxPoint x="220" y="361.25" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-62" connectable="0" parent="FPJRgt6FkHvsJmtA9vzT-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-style: italic; background-color: rgb(255, 255, 255);&quot;&gt;dicatat oleh&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2116" y="2" as="geometry">
+            <mxPoint x="13" y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-14" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;- idPengguna : int&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- namaLengkap : String&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- username : String&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- password : String&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- role : Role&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="145" x="235" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-16" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;Pengguna&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="145" x="235" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-22" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-19" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;- idPengeluaran : int&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- tanggal : LocalDate&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- keterangan : String&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- nominal : double&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="97.5" width="120" y="312.5" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-21" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;Pengeluaran&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="120" y="272.5" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-27" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-24" parent="1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;Pembayaran&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="195" x="480" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-26" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;- idPembayaran : int&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- tanggalBayar : LocalDateTime&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- metode : MetodePembayaran&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- nominalDiterima : double&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;- kembalian : double&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="195" x="480" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-30" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-29" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;«enumeration»&lt;/span&gt;&lt;br style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;b style=&quot;color: rgb(0, 0, 0); white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;MetodePembayaran&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="152" x="250" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-29" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;TUNAI&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;QRIS&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;TRANSFER&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="152" x="250" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-33" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;«enumeration»&lt;/span&gt;&lt;br style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;b style=&quot;color: rgb(0, 0, 0); white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;StatusPesanan&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="90" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-32" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;DISIMPAN&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;LUNAS&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;DIBATALKAN&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="130" x="90" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-36" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;«enumeration»&lt;/span&gt;&lt;br style=&quot;color: rgb(0, 0, 0); font-weight: 700; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;b style=&quot;color: rgb(0, 0, 0); white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;Role&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="90" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-35" parent="1" style="whiteSpace=wrap;html=1;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;ADMIN&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;PIMPINAN&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0); background-color: rgb(236, 236, 236);&quot;&gt;KASIR&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; font-style: italic; text-align: left; white-space: nowrap; background-color: rgb(236, 236, 236);&quot;&gt;Tipe enumerasi (dipakai sebagai tipe atribut)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="5" width="145" x="130" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; font-style: italic; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;memiliki&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="202" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="20" width="52" x="158" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
+          <mxGeometry height="30" width="60" x="250" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-43" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="FPJRgt6FkHvsJmtA9vzT-42" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="115" as="sourcePoint" />
+            <mxPoint x="520" y="115" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; font-style: italic; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;memiliki&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="437" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="400" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
+          <mxGeometry height="30" width="60" x="472.5" y="85" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; font-style: italic; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;terdiri atas&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="555" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-50" edge="1" parent="1" source="FPJRgt6FkHvsJmtA9vzT-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="FPJRgt6FkHvsJmtA9vzT-49" value="">
+          <mxGeometry relative="1" x="0.25" as="geometry">
+            <Array as="points" />
+            <mxPoint x="585" y="160" as="sourcePoint" />
+            <mxPoint x="585" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1..*" vertex="1">
+          <mxGeometry height="30" width="60" x="555" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="555" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; font-style: italic; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;mencatat&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="420" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="360" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-59" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="20" x="480" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-64" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..*" vertex="1">
+          <mxGeometry height="30" width="60" x="110" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px; font-style: italic; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;dibayar melalui&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="547.5" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="52" x="555" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="FPJRgt6FkHvsJmtA9vzT-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0..1" vertex="1">
+          <mxGeometry height="20" width="35" x="560" y="513" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

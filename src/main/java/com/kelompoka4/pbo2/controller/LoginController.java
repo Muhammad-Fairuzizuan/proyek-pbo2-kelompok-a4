@@ -4,14 +4,58 @@
  */
 package com.kelompoka4.pbo2.controller;
 
+import com.kelompoka4.pbo2.model.Role;
+import com.kelompoka4.pbo2.view.LoginFrame;
+import com.kelompoka4.pbo2.view.MainFrame;
+
 /**
  *
  * @author Akmall
  */
 public class LoginController {
+    private final LoginFrame loginFrame;
+    private static String namaUserAktif;
+    private static Role roleAktif;
 
-    public LoginController() {
-
+    public LoginController(LoginFrame loginFrame) {
+        this.loginFrame = loginFrame;
+        initListeners();
     }
 
+    private void initListeners() {
+        loginFrame.getBtnLogin().addActionListener(e -> prosesLogin());
+    }
+
+    public void prosesLogin() {
+        String username = loginFrame.getTxtUsername().getText().trim();
+        String password = new String(loginFrame.getTxtPassword().getPassword());
+
+        if (username.isEmpty() || password.isEmpty()) {
+            loginFrame.tampilkanError("Username dan password wajib diisi.");
+            return;
+        }
+
+        // TODO: ganti dengan autentikasi PenggunaDaoJdbc setelah model & DAO pengguna dibuat
+        namaUserAktif = username;
+        roleAktif = Role.ADMIN;
+
+        loginFrame.tampilkanPesan("Login berhasil sebagai " + namaUserAktif + " (" + roleAktif.name() + ").");
+
+        MainFrame mainFrame = new MainFrame();
+        mainFrame.setInfoPengguna(namaUserAktif, roleAktif);
+        new KategoriController(mainFrame.getKategoriPanel());
+        new MenuController(mainFrame.getMenuPanel());
+        new LaporanController(mainFrame.getLaporanPanel());
+        mainFrame.setLocationRelativeTo(null);
+        mainFrame.setVisible(true);
+        loginFrame.dispose();
+    }
+
+    public static String getNamaUserAktif() {
+        return namaUserAktif;
+    }
+
+    public static Role getRoleAktif() {
+        return roleAktif;
+    }
 }

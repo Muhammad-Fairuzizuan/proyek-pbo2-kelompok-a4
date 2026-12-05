@@ -44,23 +44,6 @@ src/main/java/com/kelompoka4/pbo2/
 
 ---
 
-## Cara Menjalankan Proyek
-
-### 1. Melalui Apache NetBeans (Disarankan)
-1. Pilih **File → Open Project...** lalu arahkan ke folder repository `proyek-pbo2-kelompok-a4`.
-2. Tunggu NetBeans mengunduh dependensi Maven (`flatlaf`).
-3. Klik kanan proyek → **Build** (atau `F11`), lalu klik **Run** (atau `F6`).
-
-### 2. Melalui Terminal (Maven CLI)
-```bash
-mvn clean compile
-mvn exec:java
-```
-
----
-
-## Alur Pengerjaan Bertahap (Checkpoint 2)
-
 Setiap anggota mengerjakan bagiannya pada branch masing-masing agar seluruh anggota memiliki kontribusi commit yang tercatat rapi:
 
 1. **Tahap 1 (Muhammad Fairuzizuan)**: Setup `pom.xml` (Maven + FlatLaf), paket `dao.memori`, `App.java`, `MainFrame`, dan `README.md`.

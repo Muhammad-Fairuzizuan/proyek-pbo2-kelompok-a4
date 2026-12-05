@@ -35,32 +35,29 @@ public class MainFrame extends javax.swing.JFrame {
     private void initComponents() {
 
         headerPanel = new javax.swing.JPanel();
-        lblJudul = new javax.swing.JLabel();
+        labelJudul = new javax.swing.JLabel();
         contentPanel = new javax.swing.JPanel();
-        lblPlaceholder = new javax.swing.JLabel();
+        kontelLabel = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("KaKeKo - Aplikasi Kasir Kedai Kopi");
-        setPreferredSize(new java.awt.Dimension(960, 620));
 
         headerPanel.setBackground(new java.awt.Color(78, 52, 46));
         headerPanel.setBorder(javax.swing.BorderFactory.createEmptyBorder(14, 20, 14, 20));
         headerPanel.setLayout(new java.awt.BorderLayout());
 
-        lblJudul.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
-        lblJudul.setForeground(new java.awt.Color(255, 255, 255));
-        lblJudul.setText("KaKeKo — Aplikasi Kasir Kedai Kopi");
-        headerPanel.add(lblJudul, java.awt.BorderLayout.WEST);
+        labelJudul.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
+        labelJudul.setForeground(new java.awt.Color(255, 255, 255));
+        labelJudul.setText("KaKeKo — Aplikasi Kasir Kedai Kopi");
+        headerPanel.add(labelJudul, java.awt.BorderLayout.WEST);
 
         getContentPane().add(headerPanel, java.awt.BorderLayout.NORTH);
 
         contentPanel.setBorder(javax.swing.BorderFactory.createEmptyBorder(16, 16, 16, 16));
         contentPanel.setLayout(new java.awt.BorderLayout());
 
-        lblPlaceholder.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
-        lblPlaceholder.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblPlaceholder.setText("Fondasi Proyek KaKeKo (Maven + FlatLaf) siap digunakan.");
-        contentPanel.add(lblPlaceholder, java.awt.BorderLayout.CENTER);
+        kontelLabel.setText("Ini Kontennya :v");
+        contentPanel.add(kontelLabel, java.awt.BorderLayout.CENTER);
 
         getContentPane().add(contentPanel, java.awt.BorderLayout.CENTER);
 
@@ -71,7 +68,7 @@ public class MainFrame extends javax.swing.JFrame {
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JPanel contentPanel;
     private javax.swing.JPanel headerPanel;
-    private javax.swing.JLabel lblJudul;
-    private javax.swing.JLabel lblPlaceholder;
+    private javax.swing.JLabel kontelLabel;
+    private javax.swing.JLabel labelJudul;
     // End of variables declaration//GEN-END:variables
 }

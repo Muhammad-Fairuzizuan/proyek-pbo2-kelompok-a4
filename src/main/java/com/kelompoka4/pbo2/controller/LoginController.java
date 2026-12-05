@@ -4,6 +4,8 @@
  */
 package com.kelompoka4.pbo2.controller;
 
+import com.kelompoka4.pbo2.dao.KategoriDao;
+import com.kelompoka4.pbo2.dao.memori.KategoriDaoMemori;
 import com.kelompoka4.pbo2.model.Role;
 import com.kelompoka4.pbo2.view.LoginFrame;
 import com.kelompoka4.pbo2.view.MainFrame;
@@ -35,17 +37,21 @@ public class LoginController {
             return;
         }
 
-        // TODO: ganti dengan autentikasi PenggunaDaoJdbc setelah model & DAO pengguna dibuat
+        // TODO: ganti dengan autentikasi DAO pengguna bila model & DAO pengguna sudah dibuat
         namaUserAktif = username;
         roleAktif = Role.ADMIN;
 
         loginFrame.tampilkanPesan("Login berhasil sebagai " + namaUserAktif + " (" + roleAktif.name() + ").");
 
+        KategoriDao kategoriDao = new KategoriDaoMemori();
+
         MainFrame mainFrame = new MainFrame();
         mainFrame.setInfoPengguna(namaUserAktif, roleAktif);
-        new KategoriController(mainFrame.getKategoriPanel());
+        new KategoriController(mainFrame.getKategoriPanel(), kategoriDao);
         new MenuController(mainFrame.getMenuPanel());
         new LaporanController(mainFrame.getLaporanPanel());
+        new PenggunaController(mainFrame.getPenggunaPanel());
+        new PengeluaranController(mainFrame.getPengeluaranPanel());
         mainFrame.setLocationRelativeTo(null);
         mainFrame.setVisible(true);
         loginFrame.dispose();

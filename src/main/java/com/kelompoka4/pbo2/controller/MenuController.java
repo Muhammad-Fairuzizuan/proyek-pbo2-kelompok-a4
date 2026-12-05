@@ -7,11 +7,12 @@ package com.kelompoka4.pbo2.controller;
 import com.kelompoka4.pbo2.dao.DataAksesException;
 import com.kelompoka4.pbo2.dao.KategoriDao;
 import com.kelompoka4.pbo2.dao.MenuDao;
-import com.kelompoka4.pbo2.dao.jdbc.KategoriDaoJdbc;
 import com.kelompoka4.pbo2.dao.jdbc.MenuDaoJdbc;
+import com.kelompoka4.pbo2.dao.memori.KategoriDaoMemori;
 import com.kelompoka4.pbo2.model.Menu;
 import com.kelompoka4.pbo2.model.kategori;
 import com.kelompoka4.pbo2.view.MenuPanel;
+import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
 import javax.swing.DefaultComboBoxModel;
@@ -27,7 +28,7 @@ public class MenuController {
     private final MenuPanel view;
 
     public MenuController(MenuPanel view) {
-        this(view, new MenuDaoJdbc(), new KategoriDaoJdbc());
+        this(view, new MenuDaoJdbc(), new KategoriDaoMemori());
     }
 
     public MenuController(MenuPanel view, MenuDao menuDao, KategoriDao kategoriDao) {
@@ -61,7 +62,11 @@ public class MenuController {
     }
 
     public void muatData() {
-        tampilkanKeTabel(menuDao.cariSemua());
+        try {
+            tampilkanKeTabel(menuDao.cariSemua());
+        } catch (DataAksesException ex) {
+            tampilkanKeTabel(Collections.emptyList());
+        }
     }
 
     public void cariMenu() {

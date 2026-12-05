@@ -1,16 +1,30 @@
 package com.kelompoka4.pbo2.view;
 
+import com.kelompoka4.pbo2.model.Role;
 import java.awt.BorderLayout;
+import java.awt.Color;
+import javax.swing.JButton;
+import javax.swing.JOptionPane;
 import javax.swing.JPanel;
 
 /**
- * Jendela utama aplikasi KaKeKo.
- * Menyediakan area konten yang dapat diganti dengan JPanel Form (mis. MenuPanel).
+ * Jendela utama aplikasi KaKeKo dengan navigasi sidebar dan area konten dinamis.
  */
 public class MainFrame extends javax.swing.JFrame {
 
+    private static final Color SIDEBAR_BTN_DEFAULT = new Color(245, 239, 234);
+    private static final Color SIDEBAR_BTN_ACTIVE = new Color(215, 204, 200);
+
+    private final MenuPanel menuPanel = new MenuPanel();
+    private final KategoriPanel kategoriPanel = new KategoriPanel();
+    private final PenggunaPanel penggunaPanel = new PenggunaPanel();
+    private final TransaksiPanel transaksiPanel = new TransaksiPanel();
+    private final PengeluaranPanel pengeluaranPanel = new PengeluaranPanel();
+    private final LaporanPanel laporanPanel = new LaporanPanel();
+
     public MainFrame() {
         initComponents();
+        tampilkanHalaman(menuPanel, btnNavMenu);
     }
 
     /**
@@ -25,6 +39,85 @@ public class MainFrame extends javax.swing.JFrame {
         contentPanel.repaint();
     }
 
+    private void tampilkanHalaman(JPanel panel, JButton tombolAktif) {
+        setContentPanel(panel);
+        JButton[] semuaTombol = {
+            btnNavMenu, btnNavKategori, btnNavPengguna,
+            btnNavTransaksi, btnNavPengeluaran, btnNavLaporan
+        };
+        for (JButton btn : semuaTombol) {
+            btn.setBackground(btn == tombolAktif ? SIDEBAR_BTN_ACTIVE : SIDEBAR_BTN_DEFAULT);
+        }
+    }
+
+    /**
+     * Menampilkan informasi pengguna yang sedang login di header.
+     */
+    public void setInfoPengguna(String namaLengkap, Role role) {
+        String roleText = role != null ? role.name() : "-";
+        lblUserInfo.setText(namaLengkap + " (" + roleText + ")");
+        aturHakAkses(role);
+    }
+
+    /**
+     * Mengatur visibilitas menu navigasi berdasarkan peran pengguna.
+     */
+    public void aturHakAkses(Role role) {
+        if (role == null || "ADMIN".equalsIgnoreCase(role.name())) {
+            btnNavMenu.setVisible(true);
+            btnNavKategori.setVisible(true);
+            btnNavPengguna.setVisible(true);
+            btnNavTransaksi.setVisible(true);
+            btnNavPengeluaran.setVisible(true);
+            btnNavLaporan.setVisible(true);
+            tampilkanHalaman(menuPanel, btnNavMenu);
+        } else if ("KASIR".equalsIgnoreCase(role.name())) {
+            btnNavMenu.setVisible(false);
+            btnNavKategori.setVisible(false);
+            btnNavPengguna.setVisible(false);
+            btnNavTransaksi.setVisible(true);
+            btnNavPengeluaran.setVisible(false);
+            btnNavLaporan.setVisible(false);
+            tampilkanHalaman(transaksiPanel, btnNavTransaksi);
+        } else if ("PIMPINAN".equalsIgnoreCase(role.name())) {
+            btnNavMenu.setVisible(false);
+            btnNavKategori.setVisible(false);
+            btnNavPengguna.setVisible(false);
+            btnNavTransaksi.setVisible(false);
+            btnNavPengeluaran.setVisible(false);
+            btnNavLaporan.setVisible(true);
+            tampilkanHalaman(laporanPanel, btnNavLaporan);
+        }
+    }
+
+    public MenuPanel getMenuPanel() {
+        return menuPanel;
+    }
+
+    public KategoriPanel getKategoriPanel() {
+        return kategoriPanel;
+    }
+
+    public PenggunaPanel getPenggunaPanel() {
+        return penggunaPanel;
+    }
+
+    public TransaksiPanel getTransaksiPanel() {
+        return transaksiPanel;
+    }
+
+    public PengeluaranPanel getPengeluaranPanel() {
+        return pengeluaranPanel;
+    }
+
+    public LaporanPanel getLaporanPanel() {
+        return laporanPanel;
+    }
+
+    public JButton getBtnLogout() {
+        return btnLogout;
+    }
+
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always
@@ -36,14 +129,28 @@ public class MainFrame extends javax.swing.JFrame {
 
         headerPanel = new javax.swing.JPanel();
         labelJudul = new javax.swing.JLabel();
+        userActionPanel = new javax.swing.JPanel();
+        lblUserInfo = new javax.swing.JLabel();
+        btnLogout = new javax.swing.JButton();
+        sidebarPanel = new javax.swing.JPanel();
+        lblNavigasi = new javax.swing.JLabel();
+        navWrapperPanel = new javax.swing.JPanel();
+        navButtonsPanel = new javax.swing.JPanel();
+        btnNavMenu = new javax.swing.JButton();
+        btnNavKategori = new javax.swing.JButton();
+        btnNavPengguna = new javax.swing.JButton();
+        btnNavTransaksi = new javax.swing.JButton();
+        btnNavPengeluaran = new javax.swing.JButton();
+        btnNavLaporan = new javax.swing.JButton();
         contentPanel = new javax.swing.JPanel();
-        kontelLabel = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("KaKeKo - Aplikasi Kasir Kedai Kopi");
+        setMinimumSize(new java.awt.Dimension(900, 600));
+        setPreferredSize(new java.awt.Dimension(1060, 660));
 
         headerPanel.setBackground(new java.awt.Color(78, 52, 46));
-        headerPanel.setBorder(javax.swing.BorderFactory.createEmptyBorder(14, 20, 14, 20));
+        headerPanel.setBorder(javax.swing.BorderFactory.createEmptyBorder(12, 20, 12, 20));
         headerPanel.setLayout(new java.awt.BorderLayout());
 
         labelJudul.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
@@ -51,24 +158,182 @@ public class MainFrame extends javax.swing.JFrame {
         labelJudul.setText("KaKeKo — Aplikasi Kasir Kedai Kopi");
         headerPanel.add(labelJudul, java.awt.BorderLayout.WEST);
 
+        userActionPanel.setOpaque(false);
+        userActionPanel.setLayout(new java.awt.FlowLayout(java.awt.FlowLayout.RIGHT, 12, 0));
+
+        lblUserInfo.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
+        lblUserInfo.setForeground(new java.awt.Color(245, 239, 234));
+        lblUserInfo.setText("ADMIN");
+        userActionPanel.add(lblUserInfo);
+
+        btnLogout.setText("Logout");
+        btnLogout.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnLogoutActionPerformed(evt);
+            }
+        });
+        userActionPanel.add(btnLogout);
+
+        headerPanel.add(userActionPanel, java.awt.BorderLayout.EAST);
+
         getContentPane().add(headerPanel, java.awt.BorderLayout.NORTH);
 
-        contentPanel.setBorder(javax.swing.BorderFactory.createEmptyBorder(16, 16, 16, 16));
+        sidebarPanel.setBackground(new java.awt.Color(245, 239, 234));
+        sidebarPanel.setBorder(javax.swing.BorderFactory.createCompoundBorder(javax.swing.BorderFactory.createMatteBorder(0, 0, 0, 1, new java.awt.Color(215, 204, 200)), javax.swing.BorderFactory.createEmptyBorder(14, 10, 14, 10)));
+        sidebarPanel.setPreferredSize(new java.awt.Dimension(180, 500));
+        sidebarPanel.setLayout(new java.awt.BorderLayout(0, 12));
+
+        lblNavigasi.setFont(new java.awt.Font("Segoe UI", 1, 12)); // NOI18N
+        lblNavigasi.setForeground(new java.awt.Color(109, 76, 65));
+        lblNavigasi.setText("MENU NAVIGASI");
+        sidebarPanel.add(lblNavigasi, java.awt.BorderLayout.NORTH);
+
+        navWrapperPanel.setOpaque(false);
+        navWrapperPanel.setLayout(new java.awt.BorderLayout());
+
+        navButtonsPanel.setOpaque(false);
+        navButtonsPanel.setLayout(new java.awt.GridLayout(0, 1, 0, 8));
+
+        btnNavMenu.setBackground(new java.awt.Color(245, 239, 234));
+        btnNavMenu.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
+        btnNavMenu.setText("Master Menu");
+        btnNavMenu.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        btnNavMenu.setPreferredSize(new java.awt.Dimension(170, 36));
+        btnNavMenu.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnNavMenuActionPerformed(evt);
+            }
+        });
+        navButtonsPanel.add(btnNavMenu);
+
+        btnNavKategori.setBackground(new java.awt.Color(245, 239, 234));
+        btnNavKategori.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
+        btnNavKategori.setText("Master Kategori");
+        btnNavKategori.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        btnNavKategori.setPreferredSize(new java.awt.Dimension(170, 36));
+        btnNavKategori.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnNavKategoriActionPerformed(evt);
+            }
+        });
+        navButtonsPanel.add(btnNavKategori);
+
+        btnNavPengguna.setBackground(new java.awt.Color(245, 239, 234));
+        btnNavPengguna.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
+        btnNavPengguna.setText("Master Pengguna");
+        btnNavPengguna.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        btnNavPengguna.setPreferredSize(new java.awt.Dimension(170, 36));
+        btnNavPengguna.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnNavPenggunaActionPerformed(evt);
+            }
+        });
+        navButtonsPanel.add(btnNavPengguna);
+
+        btnNavTransaksi.setBackground(new java.awt.Color(245, 239, 234));
+        btnNavTransaksi.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
+        btnNavTransaksi.setText("Transaksi Kasir");
+        btnNavTransaksi.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        btnNavTransaksi.setPreferredSize(new java.awt.Dimension(170, 36));
+        btnNavTransaksi.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnNavTransaksiActionPerformed(evt);
+            }
+        });
+        navButtonsPanel.add(btnNavTransaksi);
+
+        btnNavPengeluaran.setBackground(new java.awt.Color(245, 239, 234));
+        btnNavPengeluaran.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
+        btnNavPengeluaran.setText("Pengeluaran");
+        btnNavPengeluaran.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        btnNavPengeluaran.setPreferredSize(new java.awt.Dimension(170, 36));
+        btnNavPengeluaran.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnNavPengeluaranActionPerformed(evt);
+            }
+        });
+        navButtonsPanel.add(btnNavPengeluaran);
+
+        btnNavLaporan.setBackground(new java.awt.Color(245, 239, 234));
+        btnNavLaporan.setFont(new java.awt.Font("Segoe UI", 0, 13)); // NOI18N
+        btnNavLaporan.setText("Laporan");
+        btnNavLaporan.setHorizontalAlignment(javax.swing.SwingConstants.LEFT);
+        btnNavLaporan.setPreferredSize(new java.awt.Dimension(170, 36));
+        btnNavLaporan.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnNavLaporanActionPerformed(evt);
+            }
+        });
+        navButtonsPanel.add(btnNavLaporan);
+
+        navWrapperPanel.add(navButtonsPanel, java.awt.BorderLayout.NORTH);
+
+        sidebarPanel.add(navWrapperPanel, java.awt.BorderLayout.CENTER);
+
+        getContentPane().add(sidebarPanel, java.awt.BorderLayout.WEST);
+
+        contentPanel.setBorder(javax.swing.BorderFactory.createEmptyBorder(12, 14, 12, 14));
         contentPanel.setLayout(new java.awt.BorderLayout());
-
-        kontelLabel.setText("Ini Kontennya :v");
-        contentPanel.add(kontelLabel, java.awt.BorderLayout.CENTER);
-
         getContentPane().add(contentPanel, java.awt.BorderLayout.CENTER);
 
         pack();
         setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
 
+    private void btnNavMenuActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNavMenuActionPerformed
+        tampilkanHalaman(menuPanel, btnNavMenu);
+    }//GEN-LAST:event_btnNavMenuActionPerformed
+
+    private void btnNavKategoriActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNavKategoriActionPerformed
+        tampilkanHalaman(kategoriPanel, btnNavKategori);
+    }//GEN-LAST:event_btnNavKategoriActionPerformed
+
+    private void btnNavPenggunaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNavPenggunaActionPerformed
+        tampilkanHalaman(penggunaPanel, btnNavPengguna);
+    }//GEN-LAST:event_btnNavPenggunaActionPerformed
+
+    private void btnNavTransaksiActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNavTransaksiActionPerformed
+        tampilkanHalaman(transaksiPanel, btnNavTransaksi);
+    }//GEN-LAST:event_btnNavTransaksiActionPerformed
+
+    private void btnNavPengeluaranActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNavPengeluaranActionPerformed
+        tampilkanHalaman(pengeluaranPanel, btnNavPengeluaran);
+    }//GEN-LAST:event_btnNavPengeluaranActionPerformed
+
+    private void btnNavLaporanActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNavLaporanActionPerformed
+        tampilkanHalaman(laporanPanel, btnNavLaporan);
+    }//GEN-LAST:event_btnNavLaporanActionPerformed
+
+    private void btnLogoutActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnLogoutActionPerformed
+        int konfirmasi = JOptionPane.showConfirmDialog(
+                this,
+                "Yakin ingin keluar ke halaman login?",
+                "Konfirmasi Logout",
+                JOptionPane.YES_NO_OPTION
+        );
+        if (konfirmasi == JOptionPane.YES_OPTION) {
+            LoginFrame loginFrame = new LoginFrame();
+            loginFrame.setVisible(true);
+            dispose();
+        }
+    }//GEN-LAST:event_btnLogoutActionPerformed
+
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btnLogout;
+    private javax.swing.JButton btnNavKategori;
+    private javax.swing.JButton btnNavLaporan;
+    private javax.swing.JButton btnNavMenu;
+    private javax.swing.JButton btnNavPengeluaran;
+    private javax.swing.JButton btnNavPengguna;
+    private javax.swing.JButton btnNavTransaksi;
     private javax.swing.JPanel contentPanel;
     private javax.swing.JPanel headerPanel;
-    private javax.swing.JLabel kontelLabel;
     private javax.swing.JLabel labelJudul;
+    private javax.swing.JLabel lblNavigasi;
+    private javax.swing.JLabel lblUserInfo;
+    private javax.swing.JPanel navButtonsPanel;
+    private javax.swing.JPanel navWrapperPanel;
+    private javax.swing.JPanel sidebarPanel;
+    private javax.swing.JPanel userActionPanel;
     // End of variables declaration//GEN-END:variables
 }

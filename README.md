@@ -41,12 +41,3 @@ src/main/java/com/kelompoka4/pbo2/
 ├── config/                # Konfigurasi koneksi database & sesi
 └── util/                  # Utilitas pendukung (format mata uang, cetak struk, dll.)
 ```
-
----
-
-Setiap anggota mengerjakan bagiannya pada branch masing-masing agar seluruh anggota memiliki kontribusi commit yang tercatat rapi:
-
-1. **Tahap 1 (Muhammad Fairuzizuan)**: Setup `pom.xml` (Maven + FlatLaf), paket `dao.memori`, `App.java`, `MainFrame`, dan `README.md`.
-2. **Tahap 2 (Fachri Albar)**: Implementasi model `Kategori` & `Menu` serta interface `KategoriDAO` & `MenuDAO`.
-3. **Tahap 3 (Muhammad Rifaldi)**: Implementasi `KategoriDAOMemori`, `MenuDAOMemori`, dan `MenuController`.
-4. **Tahap 4 (Akmal Adi Rizky)**: Pembuatan `MenuPanel` (`JPanel Form` NetBeans) dan integrasi penuh dengan `MainFrame` menggunakan DAO memori.

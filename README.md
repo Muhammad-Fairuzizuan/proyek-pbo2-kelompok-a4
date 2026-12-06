@@ -1,3 +1,5 @@
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/574e3096-5f9e-4f0f-9dc3-ab781d0a8009" />
+
 # KaKeKo — Aplikasi Kasir Kedai Kopi
 
 Proyek Kelompok **A4** mata kuliah **Pemrograman Berbasis Objek 2 (PBO 2)** — Program Studi Teknik Informatika, Fakultas Teknologi Informasi, UNISKA Banjarmasin.

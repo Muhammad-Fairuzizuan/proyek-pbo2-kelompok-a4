@@ -1,13 +1,14 @@
 package com.kelompoka4.pbo2;
 
 import com.formdev.flatlaf.FlatLightLaf;
-import com.kelompoka4.pbo2.view.MainFrame;
+import com.kelompoka4.pbo2.controller.LoginController;
+import com.kelompoka4.pbo2.view.LoginFrame;
 import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
 
 /**
  * Titik masuk utama aplikasi KaKeKo (Aplikasi Kasir Kedai Kopi).
- * Menginisialisasi tema FlatLaf lalu menampilkan jendela utama.
+ * Menginisialisasi tema FlatLaf lalu menampilkan jendela login beserta controllernya.
  */
 public class App {
 
@@ -22,9 +23,10 @@ public class App {
         }
 
         SwingUtilities.invokeLater(() -> {
-            MainFrame frame = new MainFrame();
-            frame.setLocationRelativeTo(null);
-            frame.setVisible(true);
+            LoginFrame loginFrame = new LoginFrame();
+            new LoginController(loginFrame);
+            loginFrame.setLocationRelativeTo(null);
+            loginFrame.setVisible(true);
         });
     }
 }

@@ -1,5 +1,6 @@
 package com.kelompoka4.pbo2.view;
 
+import com.kelompoka4.pbo2.controller.LoginController;
 import com.kelompoka4.pbo2.model.Role;
 import java.awt.BorderLayout;
 import java.awt.Color;
@@ -21,10 +22,12 @@ public class MainFrame extends javax.swing.JFrame {
     private final TransaksiPanel transaksiPanel = new TransaksiPanel();
     private final PengeluaranPanel pengeluaranPanel = new PengeluaranPanel();
     private final LaporanPanel laporanPanel = new LaporanPanel();
+    private Runnable onKategoriOpened;
+    private Runnable onMenuOpened;
 
     public MainFrame() {
         initComponents();
-        tampilkanHalaman(menuPanel, btnNavMenu);
+        tampilkanHalaman(kategoriPanel, btnNavKategori);
     }
 
     /**
@@ -48,6 +51,19 @@ public class MainFrame extends javax.swing.JFrame {
         for (JButton btn : semuaTombol) {
             btn.setBackground(btn == tombolAktif ? SIDEBAR_BTN_ACTIVE : SIDEBAR_BTN_DEFAULT);
         }
+        if (panel == kategoriPanel && onKategoriOpened != null) {
+            onKategoriOpened.run();
+        } else if (panel == menuPanel && onMenuOpened != null) {
+            onMenuOpened.run();
+        }
+    }
+
+    public void setOnKategoriOpened(Runnable onKategoriOpened) {
+        this.onKategoriOpened = onKategoriOpened;
+    }
+
+    public void setOnMenuOpened(Runnable onMenuOpened) {
+        this.onMenuOpened = onMenuOpened;
     }
 
     /**
@@ -70,7 +86,7 @@ public class MainFrame extends javax.swing.JFrame {
             btnNavTransaksi.setVisible(true);
             btnNavPengeluaran.setVisible(true);
             btnNavLaporan.setVisible(true);
-            tampilkanHalaman(menuPanel, btnNavMenu);
+            tampilkanHalaman(kategoriPanel, btnNavKategori);
         } else if ("KASIR".equalsIgnoreCase(role.name())) {
             btnNavMenu.setVisible(false);
             btnNavKategori.setVisible(false);
@@ -313,6 +329,8 @@ public class MainFrame extends javax.swing.JFrame {
         );
         if (konfirmasi == JOptionPane.YES_OPTION) {
             LoginFrame loginFrame = new LoginFrame();
+            new LoginController(loginFrame);
+            loginFrame.setLocationRelativeTo(null);
             loginFrame.setVisible(true);
             dispose();
         }

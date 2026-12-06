@@ -314,7 +314,7 @@ public class MenuPanel extends javax.swing.JPanel {
                 }
             }
         }
-        txtHarga.setText(harga != null ? harga.toString().replaceAll("[^0-9.]", "") : "");
+        txtHarga.setText(harga != null ? harga.toString().replaceAll("[^0-9]", "") : "");
         txtStok.setText(stok != null ? stok.toString() : "");
         chkAktif.setSelected(status == null || "Aktif".equalsIgnoreCase(status.toString()) || "true".equalsIgnoreCase(status.toString()));
     }//GEN-LAST:event_tblMenuMouseClicked
